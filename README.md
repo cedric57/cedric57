@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://cedric-grun.fr"><img src="https://img.shields.io/badge/Hub-cedric--grun.fr-00AAFF?style=for-the-badge&logo=astro&logoColor=white" alt="Hub central cedric-grun.fr" /></a>
-  <a href="https://www.youtube.com/@statdash"><img src="https://img.shields.io/badge/YouTube-StatDash-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Chaîne YouTube StatDash" /></a>
+  <a href="https://www.youtube.com/@statdashdata"><img src="https://img.shields.io/badge/YouTube-StatDash-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Chaîne YouTube StatDash" /></a>
   <a href="https://linkedin.com/in/cedric-grun"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Profil LinkedIn de Cédric Grun" /></a>
   <a href="https://buttondown.com/cedricgrun"><img src="https://img.shields.io/badge/Newsletter-Buttondown-FF6D5A?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Newsletter sur Buttondown" /></a>
   <a href="mailto:cedric.grun@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Envoyer un email à Cédric" /></a>
