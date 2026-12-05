@@ -114,7 +114,7 @@
 | Plateforme | Lien |
 | :--- | :--- |
 | 🌐 Hub | [cedric-grun.fr](https://cedric-grun.fr) |
-| 📺 YouTube | [StatDash](https://www.youtube.com/@statdash) |
+| 📺 YouTube | [StatDash](https://www.youtube.com/@statdashdata) |
 | 💼 LinkedIn | [linkedin.com/in/cedric-grun](https://linkedin.com/in/cedric-grun) |
 | 📧 Email | [cedric.grun@gmail.com](mailto:cedric.grun@gmail.com) |
 | 📬 Newsletter | [buttondown.com/cedricgrun](https://buttondown.com/cedricgrun) |
