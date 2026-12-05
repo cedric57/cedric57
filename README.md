@@ -63,7 +63,7 @@
 
 | Projet | Statut | Description | Stack |
 | :--- | :--- | :--- | :--- |
-| [StatDash](https://www.youtube.com/@statdash) · [repo](https://github.com/cedric57/bar-chart-race) | 🧪 Test format | Chaîne YouTube data & dev : bar races et data stories générées avec Remotion | Remotion, Node.js, Tailwind |
+| [StatDash](https://www.youtube.com/@statdashdata) · [repo](https://github.com/cedric57/bar-chart-race) | 🧪 Test format | Chaîne YouTube data & dev : bar races et data stories générées avec Remotion | Remotion, Node.js, Tailwind |
 | [Hub central](https://cedric-grun.fr) | 🟢 En ligne | Portfolio, blog, comparatifs, outils, newsletter | Astro, Cloudflare Pages, Tailwind |
 | [Outils du hub](https://cedric-grun.fr/outils) | 🚧 Build | Outils client-side (Base64, JSON, convertisseurs…) + tier Pro | Astro, Clerk, Stripe, D1 |
 | [Storybook](https://github.com/cedric57/storybook) | 🧪 Prototype | Livres illustrés pour enfants (LLM + diffusion + PDF) | Python, uv, diffusers |
