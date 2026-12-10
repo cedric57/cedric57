@@ -83,8 +83,8 @@
 <!-- YOUTUBE-VIDEOS-LIST:START -->
 <table>
   <tr>
-    <td width="240"><a href="https://www.youtube.com/watch?v=6V7mSnOigSA"><img src="https://i.ytimg.com/vi/6V7mSnOigSA/mqdefault.jpg" width="240" alt="Miniature : TIOBE Index (NOVEMBER 2026): Dart surprisingly breaks into the top 20 | Bar Chart Race" /></a></td>
-    <td><a href="https://www.youtube.com/watch?v=6V7mSnOigSA"><b>🎬 TIOBE Index (NOVEMBER 2026): Dart surprisingly breaks into the top 20 | Bar Chart Race</b></a><br /><sub>StatDash · publiée le 12 nov. 2026 · vidéo longue</sub></td>
+    <td width="240"><a href="https://www.youtube.com/watch?v=CoiTlc0ihck"><img src="https://i.ytimg.com/vi/CoiTlc0ihck/mqdefault.jpg" width="240" alt="Miniature : TIOBE Index (DECEMBER 2026): C# is losing ground to the leading languages | Bar Chart Race" /></a></td>
+    <td><a href="https://www.youtube.com/watch?v=CoiTlc0ihck"><b>🎬 TIOBE Index (DECEMBER 2026): C# is losing ground to the leading languages | Bar Chart Race</b></a><br /><sub>StatDash · publiée le 10 déc. 2026 · vidéo longue</sub></td>
   </tr>
 </table>
 <!-- YOUTUBE-VIDEOS-LIST:END -->
