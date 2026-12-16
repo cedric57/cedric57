@@ -83,8 +83,8 @@
 <!-- YOUTUBE-VIDEOS-LIST:START -->
 <table>
   <tr>
-    <td width="240"><a href="https://www.youtube.com/watch?v=SzU4phCAds0"><img src="https://i.ytimg.com/vi/SzU4phCAds0/mqdefault.jpg" width="240" alt="Miniature : AMD vs NVIDIA: $1,000 Invested in 1999 → 2026 (Dividends Reinvested) | 27-Year Stock Race" /></a></td>
-    <td><a href="https://www.youtube.com/watch?v=SzU4phCAds0"><b>🎬 AMD vs NVIDIA: $1,000 Invested in 1999 → 2026 (Dividends Reinvested) | 27-Year Stock Race</b></a><br /><sub>StatDash · publiée le 12 déc. 2026 · vidéo longue</sub></td>
+    <td width="240"><a href="https://www.youtube.com/watch?v=JuR-Ki7SxYA"><img src="https://i.ytimg.com/vi/JuR-Ki7SxYA/mqdefault.jpg" width="240" alt="Miniature : Intel vs AMD: $1,000 Invested in 1999 → 2026 (Dividends Reinvested) | 27-Year Stock Race" /></a></td>
+    <td><a href="https://www.youtube.com/watch?v=JuR-Ki7SxYA"><b>🎬 Intel vs AMD: $1,000 Invested in 1999 → 2026 (Dividends Reinvested) | 27-Year Stock Race</b></a><br /><sub>StatDash · publiée le 16 déc. 2026 · vidéo longue</sub></td>
   </tr>
 </table>
 <!-- YOUTUBE-VIDEOS-LIST:END -->
