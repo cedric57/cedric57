@@ -83,8 +83,8 @@
 <!-- YOUTUBE-VIDEOS-LIST:START -->
 <table>
   <tr>
-    <td width="240"><a href="https://www.youtube.com/watch?v=lWCkr61Ne5c"><img src="https://i.ytimg.com/vi/lWCkr61Ne5c/mqdefault.jpg" width="240" alt="Miniature : Meta vs Google: $1,000 Invested in 2012 → 2026 (Dividends Reinvested) | 14-Year Stock Race" /></a></td>
-    <td><a href="https://www.youtube.com/watch?v=lWCkr61Ne5c"><b>🎬 Meta vs Google: $1,000 Invested in 2012 → 2026 (Dividends Reinvested) | 14-Year Stock Race</b></a><br /><sub>StatDash · publiée le 18 déc. 2026 · vidéo longue</sub></td>
+    <td width="240"><a href="https://www.youtube.com/watch?v=_Qgi2PY62Xg"><img src="https://i.ytimg.com/vi/_Qgi2PY62Xg/mqdefault.jpg" width="240" alt="Miniature : Amazon vs Walmart: $1,000 Invested in 1999 → 2026 (Dividends Reinvested) | 27-Year Stock Race" /></a></td>
+    <td><a href="https://www.youtube.com/watch?v=_Qgi2PY62Xg"><b>🎬 Amazon vs Walmart: $1,000 Invested in 1999 → 2026 (Dividends Reinvested) | 27-Year Stock Race</b></a><br /><sub>StatDash · publiée le 22 déc. 2026 · vidéo longue</sub></td>
   </tr>
 </table>
 <!-- YOUTUBE-VIDEOS-LIST:END -->
